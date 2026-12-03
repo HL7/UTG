@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <List xmlns="http://hl7.org/fhir">
   <id value="fhir-Rendering"/>
   <status value="current"/>
@@ -23,6 +22,18 @@
       <type value="CodeSystem"/>
     </item>
   </entry>
+   <entry>
+    <item>
+      <reference value="CodeSystem/research-study-purpose-type"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/care-consideration"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
   <entry>
     <item>
       <reference value="CodeSystem/care-service-accessibility"/>
@@ -32,12 +43,6 @@
   <entry>
     <item>
       <reference value="CodeSystem/adjudication-error"/>
-      <type value="CodeSystem"/>
-    </item>
-  </entry>
-  <entry>
-    <item>
-      <reference value="CodeSystem/crd-coverage-detail"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
@@ -139,6 +144,12 @@
   </entry>
   <entry>
     <item>
+      <reference value="CodeSystem/us-claim-information-category"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
       <reference value="CodeSystem/usage-context-type"/>
       <type value="CodeSystem"/>
     </item>
@@ -152,6 +163,18 @@
   <entry>
     <item>
       <reference value="CodeSystem/definition-status"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/detectedissue-severity"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/detectedissue-clinical-impact"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
@@ -176,6 +199,18 @@
   <entry>
     <item>
       <reference value="CodeSystem/basic-resource-type"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/concept-properties"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/concept-property-type"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
@@ -224,6 +259,12 @@
   <entry>
     <item>
       <reference value="CodeSystem/device-status-reason"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/deviceassociation-relationship-status"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
@@ -373,6 +414,12 @@
   </entry>
   <entry>
     <item>
+      <reference value="CodeSystem/include-associated-data"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
       <reference value="CodeSystem/guide-parameter-code"/>
       <type value="CodeSystem"/>
     </item>
@@ -398,6 +445,12 @@
   <entry>
     <item>
       <reference value="CodeSystem/location-physical-type"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/reading-mode"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
@@ -734,6 +787,12 @@
   <entry>
     <item>
       <reference value="CodeSystem/ex-programcode"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/claim-adjudication-basis-categories"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
@@ -1231,19 +1290,19 @@
   </entry>
   <entry>
     <item>
-
       <reference value="CodeSystem/insurance-product-type"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
   <entry>
-    <item>      <reference value="CodeSystem/insuranceplan-plan-type"/>
+    <item>
+      <reference value="CodeSystem/insuranceplan-plan-type"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
   <entry>
     <item>
-	  <reference value="CodeSystem/insurance-coverage-type"/>
+      <reference value="CodeSystem/insurance-coverage-type"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
@@ -1465,12 +1524,6 @@
   </entry>
   <entry>
     <item>
-      <reference value="CodeSystem/hl7-work-group"/>
-      <type value="CodeSystem"/>
-    </item>
-  </entry>
-  <entry>
-    <item>
       <reference value="CodeSystem/standards-status"/>
       <type value="CodeSystem"/>
     </item>
@@ -1525,7 +1578,19 @@
   </entry>
   <entry>
     <item>
+      <reference value="CodeSystem/composition-attestation-mode"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
       <reference value="CodeSystem/match-grade"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/evidence-variable-constraint"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
@@ -1549,14 +1614,30 @@
   </entry>
   <entry>
     <item>
+      <reference value="CodeSystem/us-military-service-period"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/us-title-38-veteran-status-codes"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
       <reference value="CodeSystem/appropriateness-score"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
   <entry>
     <item>
-
-
+      <reference value="ValueSet/evidence-variable-constraint"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
       <reference value="ValueSet/care-service-accessibility"/>
       <type value="ValueSet"/>
     </item>
@@ -1596,97 +1677,91 @@
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/citation-classification-type"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/cited-artifact-status-type"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/title-type"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/cited-artifact-abstract-type"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/cited-artifact-part-type"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/citation-artifact-classifier"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
-    <item>
-      <reference value="CodeSystem/published-in-type"/>
-      <type value="CodeSystem"/>
-    </item>
-  </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/cited-medium"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/artifact-url-classifier"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/cited-artifact-classification-type"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/cited-artifact-contribution-type"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/contributor-role"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/artifact-contribution-instance-type"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/contributor-summary-type"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/contributor-summary-style"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/contributor-summary-source"/>
       <type value="CodeSystem"/>
@@ -1698,13 +1773,13 @@
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/statistic-model-code"/>
       <type value="CodeSystem"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="CodeSystem/variable-role-subtype"/>
       <type value="CodeSystem"/>
@@ -1721,10 +1796,22 @@
       <reference value="CodeSystem/time-period-ranges"/>
       <type value="CodeSystem"/>
     </item>
+  </entry> 
+  <entry>
+    <item>
+      <reference value="CodeSystem/evidence-variable-unacceptable-data-handling"/>
+      <type value="CodeSystem"/>
+    </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/certainty-type"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/research-study-purpose-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
@@ -1734,110 +1821,109 @@
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/variable-role-subtype"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/citation-summary-style"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/citation-classification-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/cited-artifact-status-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/title-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/cited-artifact-abstract-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/cited-artifact-part-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/citation-artifact-classifier"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/published-in-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/cited-medium"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/artifact-url-classifier"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/cited-artifact-classification-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/cited-artifact-contribution-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/contributor-role"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/artifact-contribution-instance-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/contributor-summary-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/contributor-summary-style"/>
       <type value="ValueSet"/>
     </item>
   </entry>
-<entry>
+  <entry>
     <item>
       <reference value="ValueSet/contributor-summary-source"/>
       <type value="ValueSet"/>
@@ -1862,7 +1948,7 @@
     </item>
   </entry>
   <entry>
-        <item>
+    <item>
       <reference value="ValueSet/adjudication-error"/>
       <type value="ValueSet"/>
     </item>
@@ -1908,19 +1994,19 @@
       <reference value="ValueSet/adverse-event-clinical-research-grades"/>
       <type value="ValueSet"/>
     </item>
-  </entry> 
+  </entry>
   <entry>
     <item>
       <reference value="ValueSet/adverse-event-clinical-research-outcomes"/>
       <type value="ValueSet"/>
     </item>
-  </entry>  
+  </entry>
   <entry>
     <item>
       <reference value="ValueSet/adverse-event-clinical-research-seriousness-criteria"/>
       <type value="ValueSet"/>
     </item>
-  </entry>  
+  </entry>
   <entry>
     <item>
       <reference value="ValueSet/adverse-event-seriousness"/>
@@ -2067,6 +2153,12 @@
   </entry>
   <entry>
     <item>
+      <reference value="ValueSet/claim-adjudication-basis-categories"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
       <reference value="ValueSet/claim-careteamrole"/>
       <type value="ValueSet"/>
     </item>
@@ -2109,6 +2201,12 @@
   </entry>
   <entry>
     <item>
+      <reference value="ValueSet/color-codes"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
       <reference value="ValueSet/common-tags"/>
       <type value="ValueSet"/>
     </item>
@@ -2140,6 +2238,24 @@
   <entry>
     <item>
       <reference value="ValueSet/composition-altcode-kind"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/composition-attestation-mode"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/concept-properties"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/concept-property-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
@@ -2344,6 +2460,42 @@
   <entry>
     <item>
       <reference value="ValueSet/definition-use"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/detectedissue-category"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/detectedissue-clinical-impact"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/detectedissue-code"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/detectedissue-severity"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/detectedissue-expected-onset-type"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/detectedissue-mitigation-action"/>
       <type value="ValueSet"/>
     </item>
   </entry>
@@ -2607,12 +2759,6 @@
   </entry>
   <entry>
     <item>
-      <reference value="ValueSet/hl7-work-group"/>
-      <type value="ValueSet"/>
-    </item>
-  </entry>
-  <entry>
-    <item>
       <reference value="ValueSet/image-reference-type"/>
       <type value="ValueSet"/>
     </item>
@@ -2629,7 +2775,7 @@
       <type value="ValueSet"/>
     </item>
   </entry>
-    <entry>
+  <entry>
     <item>
       <reference value="ValueSet/immunization-function"/>
       <type value="ValueSet"/>
@@ -2667,6 +2813,12 @@
   </entry>
   <entry>
     <item>
+      <reference value="ValueSet/include-associated-data"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
       <reference value="ValueSet/insuranceplan-applicability"/>
       <type value="ValueSet"/>
     </item>
@@ -2679,19 +2831,19 @@
   </entry>
   <entry>
     <item>
-
       <reference value="ValueSet/insurance-product-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
   <entry>
-    <item>      <reference value="ValueSet/insuranceplan-plan-type"/>
+    <item>
+      <reference value="ValueSet/insuranceplan-plan-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
   <entry>
-    <item>      
-	<reference value="ValueSet/insurance-coverage-type"/>
+    <item>
+      <reference value="ValueSet/insurance-coverage-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>
@@ -2910,7 +3062,7 @@
       <reference value="ValueSet/procedure-type"/>
       <type value="ValueSet"/>
     </item>
-  </entry>  
+  </entry>
   <entry>
     <item>
       <reference value="ValueSet/process-priority"/>
@@ -3147,6 +3299,12 @@
   </entry>
   <entry>
     <item>
+      <reference value="ValueSet/study-design"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
       <reference value="ValueSet/subscriber-relationship"/>
       <type value="ValueSet"/>
     </item>
@@ -3244,6 +3402,18 @@
   <entry>
     <item>
       <reference value="ValueSet/ucum-units"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/us-claim-information-category"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/us-title-38-veteran-status"/>
       <type value="ValueSet"/>
     </item>
   </entry>
@@ -3393,6 +3563,12 @@
   </entry>
   <entry>
     <item>
+      <reference value="ValueSet/evidence-variable-handling"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
       <reference value="ValueSet/group-code"/>
       <type value="ValueSet"/>
     </item>
@@ -3400,6 +3576,234 @@
   <entry>
     <item>
       <reference value="ValueSet/time-period-ranges"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/evidence-variable-unacceptable-data-handling"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/devicealert-annunciation"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/devicealert-category"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/devicealert-manifestation"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/devicealert-presence"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/devicealert-type"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/metric-availability"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/metric-calibration-type"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/metric-category"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/devicealert-annunciation"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/devicealert-category"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/devicealert-manifestation"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/devicealert-presence"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/devicealert-type"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/devicemetric-type"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/metric-availability"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/metric-calibration-type"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/metric-category"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/metric-calibration-state"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/metric-calibration-state"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/task-code"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/device-nametype"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/device-specification-category"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/devicedefinition-relationtype"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/device-productidentifierinudi"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/device-availability-status"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/device-category"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/observation-referencerange-normalvalue"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="CodeSystem/document-relationship-type"/>
+      <type value="CodeSystem"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/device-nametype"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/device-specification-category"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/devicedefinition-relationtype"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/device-productidentifierinudi"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/device-availability-status"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/device-category"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/specimen-role"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/observation-referencerange-normalvalue"/>
+      <type value="ValueSet"/>
+    </item>
+  </entry>
+  <entry>
+    <item>
+      <reference value="ValueSet/document-relationship-type"/>
       <type value="ValueSet"/>
     </item>
   </entry>

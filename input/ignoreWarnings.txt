@@ -6,6 +6,7 @@ CODESYSTEM_CONCEPT_NO_DISPLAY
 # 02 to be investigated
 The Implementation Guide contains no examples for this extension
 TYPE_SPECIFIC_CHECKS_DT_CANONICAL_MULTIPLE_POSSIBLE_VERSIONS
+The value set references CodeSystem 'http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets' which has status 'null'
 
 # 03 These value sets are supposed to exist
 Review the All Codes Value Set - incomplete CodeSystems generally should not have an all codes value set specified
@@ -17,8 +18,10 @@ The markdown contains content that appears to be an embedded HTML tag starting a
 # 05 Can't be helped
 The value set expansion is too large, and only a subset has been displayed
 VALUESET_INC_TOO_MANY_CODES
+% expansion has too many codes%
+%has a grammar, and cannot be enumerated directly%
 
-# 06 HL7 code systems that have not (yet) had their hierarchyMeaning element set
+# 06 Will fix in a future release. jira.hl7.org/browse/UP-790
 WARNING: CodeSystem/allergyintolerance-clinical: CodeSystem: HL7 Defined CodeSystems SHOULD have a stated value for the hierarchyMeaning element so that users know the status and meaning of the code system clearly
 WARNING: CodeSystem/allergyintolerance-verification: CodeSystem: HL7 Defined CodeSystems SHOULD have a stated value for the hierarchyMeaning element so that users know the status and meaning of the code system clearly
 WARNING: CodeSystem/appointment-cancellation-reason: CodeSystem: HL7 Defined CodeSystems SHOULD have a stated value for the hierarchyMeaning element so that users know the status and meaning of the code system clearly
@@ -26,7 +29,8 @@ WARNING: CodeSystem/condition-clinical: CodeSystem: HL7 Defined CodeSystems SHOU
 WARNING: CodeSystem/condition-ver-status: CodeSystem: HL7 Defined CodeSystems SHOULD have a stated value for the hierarchyMeaning element so that users know the status and meaning of the code system clearly
 WARNING: CodeSystem/data-absent-reason: CodeSystem: HL7 Defined CodeSystems SHOULD have a stated value for the hierarchyMeaning element so that users know the status and meaning of the code system clearly
 WARNING: CodeSystem/goal-achievement: CodeSystem: HL7 Defined CodeSystems SHOULD have a stated value for the hierarchyMeaning element so that users know the status and meaning of the code system clearly
-Constraint failed: csd-2: 'If there is an explicit hierarchy, a hierarchyMeaning should be provided' (defined in http://hl7.org/fhir/StructureDefinition/CodeSystem)
+Constraint failed: csd-2: 'If there is an explicit hierarchy, a hierarchyMeaning should be provided (concept.concept.exists() implies hierarchyMeaning.exists())' (defined in http://hl7.org/fhir/StructureDefinition/CodeSystem)
+Constraint failed: scs-1: 'If a codesystem contains nested concepts, it must specify hierarchyMeaning (concept.concept.exists() implies hierarchyMeaning.exists())'
 
 # 07 this is intended behavior
 WARNING: ValueSet/v3-SecurityAlterationIntegrityObservationType: ValueSet.description: The markdown contains content that appears to be an embedded HTML tag starting at '<p'. This will (or SHOULD) be escaped by the presentation layer. The content should be checked to confirm that this is the desired behaviour
@@ -40,7 +44,6 @@ An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xh
 # 09 expected behaviour
 The value set references CodeSystem 'http://www.ada.org/snodent' which has status 'fragment'
 The value set references CodeSystem 'http://terminology.hl7.org/CodeSystem/v3-mediaType' which has status 'fragment'
-Unable to evaluate based on code system with status = not-present
 The value set references CodeSystem 'http://terminology.hl7.org/CodeSystem/insurance-plan-type' which has status 'fragment'
 The value set references CodeSystem 'http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl' which has status 'fragment'
 
@@ -53,12 +56,12 @@ Reference to deprecated ValueSet http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0
 # 12 Many of these are intentional.  Will unsuppress and check the rest after this release
 CODESYSTEM_PROPERTY_CODE_DEFAULT_WARNING
 
-# 13 Will fix in next release
+# 13 Will fix in later release
 CODESYSTEM_PROPERTY_UNDEFINED
 
 # 14 This code should have remained in the code system for backwards compatibility.  These 
 Terminology_TX_NoValid_16
-The System URI could not be determined for the code 'att' in the ValueSet 'http://hl7.org/fhir/ValueSet/hl7-work-group|5.2.0'
+The System URI could not be determined for the code 'att' in the ValueSet 'http://hl7.org/fhir/ValueSet/hl7-work-group|5.3.0'
 
 # 15 True, but these are retired code systems so we'll ignore it
 When a CodeSystem has content = 'complete', it doesnt make sense for there to be no concepts defined
@@ -79,13 +82,6 @@ TYPE_SPECIFIC_CHECKS_DT_MARKDOWN_HTML
 #20 Will consider dealing with deprecated and inactive concepts in includes at a later date
 DEPRECATED_CONCEPT_FOUND
 INACTIVE_CONCEPT_FOUND
-	
-# 21 Will fix with a pro forma UTG ticket in next release
-MSG_DEPENDS_ON_RETIRED
-
-# 22 Draft code systems will be dealth with later
-MSG_DRAFT
-VALIDATION_VAL_STATUS_INCONSISTENT_HINT
 
 # 23 Need to investigate further.  URLS do resolve
 REFERENCE_REF_REL_UNSOLVEABLE
@@ -93,10 +89,8 @@ REFERENCE_REF_REL_UNSOLVEABLE
 # 24 intended behaviour
 The markdown contains content that appears to be an embedded HTML tag starting at '<e'. This will (or SHOULD) be escaped by the presentation layer. The content should be checked to confirm that this is the desired behaviour
 
-# 25 need to resolve property later
+# 25 need to resolve property issues later
 Type_Specific_Checks_DT_URL_Resolve
-
-# 26 The internalID property will be removed at a later date.  Suppressing for now.
 CODESYSTEM_PROPERTY_BAD_INTERNAL_REFERENCE
 
 # 27 Will resolve bad filters later
@@ -106,20 +100,51 @@ VALUESET_BAD_FILTER_VALUE_VALID_CODE_INACTIVE
 # 28 Will deal with incorrect displays later
 VALUESET_CODE_CONCEPT_HINT
 
-# 29 This is the correct identifier
-It is not valid to refer to a CodeSystem by an identifier like this 'urn:oid:2.16.840.1.113883.6.238' - use 'http://terminology.hl7.org/CodeSystem/v2-0005'
-
 # 30 nothing can be done about this for now
 VALUESET_INC_CS_NO_SUPPORT
 VALUESET_UNKNOWN_FILTER_PROPERTY_NO_CS
-WARNING: CodeSystem-research-subject-milestone.html#/html/body/div/div/div/div/div/p/p/a at Line 241, column 217: The link 'http://terminology.hl7.org/ValueSet/research-subject-milestones' for "Research Subject Milestones" is a canonical link and is therefore unsafe with regard to versions
-WARNING: ValueSet-research-subject-milestone.html#/html/body/div/div/div/div/div/p/p/a at Line 240, column 209: The link 'http://terminology.hl7.org/ValueSet/research-subject-milestones' for "Research Subject Milestones" is a canonical link and is therefore unsafe with regard to versions
-WARNING: /scratch/repo/output/ValueSet-v3-ActUncertainty.html: Illegal HTML: illegal html element: PQ ( in the value and NOT using the uncertaintyCode. Also, when differential diagnoses are enumerated or weighed for probability, the UVP or UVN must be used, not the uncertaintyCode. The use of the uncertaintyCode is appropriate only if the entirety of the Act and its dependent Acts is questioned.)
-WARNING: artifacts.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/p/a at Line 14443, column 209: The link 'http://terminology.hl7.org/ValueSet/research-subject-milestones' for "Research Subject Milestones" is a canonical link and is therefore unsafe with regard to versions
-WARNING: artifacts.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/p/a at Line 26400, column 217: The link 'http://terminology.hl7.org/ValueSet/research-subject-milestones' for "Research Subject Milestones" is a canonical link and is therefore unsafe with regard to versions
+Error from https://tx.fhir.org/r5: Error: The code System "http://www.ama-assn.org/go/cpt" has a grammar, and cannot be enumerated directly
+Error from https://tx.fhir.org/r5: Error: The code system definition for http://terminology.hl7.org/CodeSystem/time-period-ranges has no content, so this expansion cannot be performed
+Unable to expand included value set 'http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7151.html': Unable to expand imported value set: Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'doi:10.1016/S0735-1097(99)00126-6' could not be found, so the value set cannot be expanded (and Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'doi:10.1016/S0735-1097(99)00126-6' could not be found, so the value set cannot be expanded )
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/nubc-UB92' could not be found, so the value set cannot be expanded
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'https://www.nubc.org/CodeSystem/PatDischargeStatus' could not be found, so the value set cannot be expanded
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/SCDHEC-GISSpatialAccuracyTiers' could not be found, so the value set cannot be expanded
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/naics' could not be found, so the value set cannot be expanded
+WARNING: ValueSet.where(id = 'v3-ObservationType'): Unable to expand included value set 'http://terminology.hl7.org/ValueSet/v3-LogicalObservationIdentifierNamesAndCodes': Unable to expand imported value set: Error from http://tx.fhir.org/r5: The value set '' expansion has too many codes to display (>10000) (and Error from https://tx.fhir.org/r5: Error: display must be provided)
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/epsg-crs' could not be found, so the value set cannot be expanded
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/epsg-ca' could not be found, so the value set cannot be expanded
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'https://www.nlm.nih.gov/mesh' could not be found, so the value set cannot be expanded
+Error from https://tx.fhir.org/r5: Error: The code System "http://snomed.info/sct" has a grammar, and cannot be enumerated directly
+Error from https://tx.fhir.org/r5: Error: The code system definition for http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets has no content property, so this expansion cannot be performed
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/EPSG-GeodeticParameterDataset' could not be found, so the value set cannot be expanded
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/icd9cm' could not be found, so the value set cannot be expanded
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'https://www.nlm.nih.gov/mesh' could not be found, so the value set cannot be expanded
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/v2-0895' could not be found, so the value set cannot be expanded
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/v2-0456' could not be found, so the value set cannot be expanded
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/v2-0351' could not be found, so the value set cannot be expanded
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/v2-0350' could not be found, so the value set cannot be expanded
+WARNING: ValueSet.where(id = 'v3-xActBillableCode'): Unable to expand included value set 'http://terminology.hl7.org/ValueSet/v3-ObservationType': Unable to expand included value set 'http://terminology.hl7.org/ValueSet/v3-LogicalObservationIdentifierNamesAndCodes': Unable to expand imported value set: Error from http://tx.fhir.org/r5: The value set '' expansion has too many codes to display (>10000) (and Error from https://tx.fhir.org/r5: Error: display must be provided)
 
-# 31 Most of these are retired entries that just need to be updated to say retired.  Will handle in next release
-%Resource is not deprecated, but the description mentions deprecated - check whether it should be deprecated
+# 31 Will deal with these in later release.  Most are retired
+Resource is not deprecated, but the description mentions deprecated - check whether it should be deprecated
 
-# 32 Not planning to pin canonicals in THO
-WARNING: ValueSet/artifact-version-policy: ValueSet.compose.include[0]: There are multiple different potential matches for the url 'http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.2.0', found versions: 2.0.0, 5.2.0. Suggested fix: change the canonical reference from 'http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes' to 'http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|5.2.0'
+# 32 Fix in later release
+Resource has a language, but the XHTML does not have an lang or an xml:lang tag (needs both - see https://www.w3.org/TR/i18n-html-tech-lang/#langvalues)
+Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20200731' could not be found, so the value set cannot be expanded. Valid versions: http://snomed.info/sct/11000146104/version/20240930, http://snomed.info/sct/11000172109/version/20231115, http://snomed.info/sct/2011000195101/version/20230607, http://snomed.info/sct/32506021000036107/version/20230731, http://snomed.info/sct/45991000052106/version/20231130, http://snomed.info/sct/554471000005108/version/20250930, http://snomed.info/sct/731000124108/version/20230301, http://snomed.info/sct/731000124108/version/20240301, http://snomed.info/sct/731000124108/version/20250901, http://snomed.info/sct/827022005/version/20241216, http://snomed.info/sct/83821000000107/version/20230412, http://snomed.info/sct/900000000000207008/version/20240201, http://snomed.info/sct/900000000000207008/version/20250201 and http://snomed.info/xsct/900000000000207008/version/20250814
+%should have an OID assigned to cater for possible use with OID based terminology systems%
+%could usefully have an OID assigned%
+
+# 33 Will fix in next release
+The OID %
+The html source is not well formed: Found "</tr>" expecting "</td>"%
+The html source is not well formed: Found "</td>" expecting "</a>"%
+
+# 34 THO considers it's deprecated content to still be active.
+The resource status 'active' and the standards status 'deprecated' are not consistent%
+
+# 35 Will investigate but might be necessary due to usage of AU content
+A definition for CodeSystem 'http://terminology.hl7.org.au/CodeSystem/v2-0203' could not be found, so the code cannot be validated
+None of the codings provided are in the value set 'Naming System Identifier System Type' (http://hl7.org/fhir/ValueSet/namingsystem-identifier-system-type|5.0.0), and a coding is recommended to come from this value set%
+
+# 36 This is THO
+Most code systems defined in HL7 IGs will need to move to THO later during the process.%
