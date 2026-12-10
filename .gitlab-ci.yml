@@ -30,10 +30,11 @@ build-job:
 # cp line explicitly copies the jar encapsulated in Docker image; _updatePublisher pulls a new one. Comment/Uncomment these lines for desired execution/testing.
 #    - cp /utgbuild/publisher.jar ../.
     - echo "......Retrieving a fresh copy of the publisher......"
-    - /bin/bash _updatePublisher.sh -y | tee /tmp/updatePublisher.log
+    - mkdir -p input-cache
+    - curl -fsSL https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar -o input-cache/publisher.jar
 # _genonce will run an actual build; simulatebuild accordingly simulates. Comment/Uncomment these lines for desired execution/testing.
     - echo "......Beginning the build proper......"
-    - /bin/bash _genonce.sh | tee /tmp/buildrun.log
+    - java -jar input-cache/publisher.jar -ig . | tee /tmp/buildrun.log
 #    - python3 /utgbuild/simulatebuild.py | tee /tmp/buildrun.log
     - echo "......Processing the results......"
     - python3 /utgbuild/processresults.py $CI_COMMIT_BRANCH | tee /tmp/message.log
