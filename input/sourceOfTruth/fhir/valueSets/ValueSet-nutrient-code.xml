@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="nutrient-code"/>
+  <meta>
+    <profile value="http://hl7.org/fhir/StructureDefinition/shareablevalueset"/>
+  </meta>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-wg">
+    <valueCode value="oo"/>
+  </extension>
+  <url value="http://terminology.hl7.org/ValueSet/nutrient-code"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.16.840.1.113883.4.642.3.386"/>
+  </identifier>
+  <identifier>
+    <use value="old"/>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.16.840.1.113883.4.642.3.373"/>
+  </identifier>
+  <identifier>
+    <use value="old"/>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.16.840.1.113883.4.642.2.207"/>
+  </identifier>
+  <version value="1.0.0"/>
+  <name value="NutrientCodes"/>
+  <title value="Nutrient Codes"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-15"/>
+  <publisher value="HL7 International"/>
+  <contact>
+    <telecom>
+      <system value="url"/>
+      <value value="http://hl7.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="hq@HL7.org"/>
+    </telecom>
+  </contact>
+  <description value="NutrientModifier :  Codes for types of nutrients that are being modified such as carbohydrate or sodium.  This value set includes codes from [SNOMED CT](http://snomed.info/sct/) where concept is-a 226355009 (Nutrients(substance)), and the concepts for Sodium, Potassium and Fluid. This is provided as a suggestive example."/>
+  <copyright value="This resource includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyright of the International Health Terminology Standards Development Organisation (IHTSDO). Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact http://www.snomed.org/snomed-ct/get-snomed-ct or info@snomed.org"/>
+  <compose>
+    <include>
+      <system value="http://snomed.info/sct"/>
+      <concept>
+        <code value="31212001"/>
+      </concept>
+      <concept>
+        <code value="68356001"/>
+      </concept>
+      <concept>
+        <code value="71482002"/>
+      </concept>
+      <concept>
+        <code value="31539008"/>
+      </concept>
+      <concept>
+        <code value="19751002"/>
+      </concept>
+      <concept>
+        <code value="63793008"/>
+      </concept>
+      <concept>
+        <code value="60471000"/>
+      </concept>
+      <concept>
+        <code value="41503000"/>
+      </concept>
+      <concept>
+        <code value="111064005"/>
+      </concept>
+      <concept>
+        <code value="29183001"/>
+      </concept>
+      <concept>
+        <code value="43268001"/>
+      </concept>
+      <concept>
+        <code value="57272005"/>
+      </concept>
+      <concept>
+        <code value="70726008"/>
+      </concept>
+      <concept>
+        <code value="73196006"/>
+      </concept>
+      <concept>
+        <code value="34865002"/>
+      </concept>
+      <concept>
+        <code value="2832002"/>
+      </concept>
+      <concept>
+        <code value="11555005"/>
+      </concept>
+      <concept>
+        <code value="25958007"/>
+      </concept>
+    </include>
+    <include>
+      <system value="http://snomed.info/sct"/>
+      <filter>
+        <property value="concept"/>
+        <op value="is-a"/>
+        <value value="226355009"/>
+      </filter>
+    </include>
+  </compose>
+</ValueSet>
