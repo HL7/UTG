@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="qualification-status" />
+  <meta>
+    <lastUpdated value="2026-12-17T15:44:31.661+00:00" />
+  </meta>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-wg">
+    <valueCode value="pa" />
+  </extension>
+  <url value="http://terminology.hl7.org/CodeSystem/qualification-status" />
+  <identifier>
+    <system value="urn:ietf:rfc:3986" />
+    <value value="urn:oid:2.16.840.1.113883.4.642.4.2137" />
+  </identifier>
+  <version value="1.0.0" />
+  <name value="QualificationStatus" />
+  <title value="Qualification Status" />
+  <status value="active" />
+  <experimental value="false" />
+  <date value="2026-12-18" />
+  <publisher value="Health Level Seven International"/>
+  <contact>
+    <telecom>
+      <system value="url"/>
+      <value value="http://hl7.org"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="hq@HL7.org"/>
+    </telecom>
+  </contact>
+  <description value="Set of statuses that apply to qualifications of practitioners and organizations" />
+  <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license.html" />
+  <caseSensitive value="true" />
+  <content value="complete" />
+  <concept>
+    <code value="active" />
+    <display value="Active" />
+    <definition value="The qualification is available to use - The qualification period may be included to indicate a time interval if required." />
+  </concept>
+  <concept>
+    <code value="inactive" />
+    <display value="Inactive" />
+    <definition value="This qualification is not available to use. This can be used without a period, and the expectation will not resume use." />
+  </concept>
+  <concept>
+    <code value="in-progress" />
+    <display value="In-progress" />
+    <definition value="The qualification is in the process of being acquired." />
+  </concept>
+  <concept>
+    <code value="pending" />
+    <display value="Pending" />
+    <definition value="The qualification is complete, however final issue/award is pending" />
+  </concept>
+  <concept>
+    <code value="temporary" />
+    <display value="Temporary" />
+    <definition value="The qualification is recognized for use on a temporary basis. The period may indicate the applicable time interval. Examples include temporary recognition while an external qualification is being verified or during an emergency." />
+  </concept>
+  <concept>
+    <code value="conditional" />
+    <display value="Conditional" />
+    <definition value="The qualification is available for use subject to specific conditions or limitations." />
+  </concept>
+  <concept>
+    <code value="provisional" />
+    <display value="Provisional" />
+    <definition value="The qualification has been granted or recognized, but that recognition is not yet final. Specific conditions or limitations apply. This status alone does not indicate whether the qualification may be used." />
+  </concept>
+  <concept>
+    <code value="suspended" />
+    <display value="Suspended" />
+    <definition value="This qualification should not be used, but may resume use in the future - the period, if included, may indicate when this started (via the end date, start date indicates when the qualification was available from)." />
+  </concept>
+  <concept>
+    <code value="revoked" />
+    <display value="Revoked" />
+    <definition value="This qualification should not be used, and is not expected to resume in the future" />
+  </concept>
+</CodeSystem>
