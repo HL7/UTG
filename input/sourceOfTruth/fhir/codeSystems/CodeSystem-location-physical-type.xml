@@ -18,7 +18,7 @@
     <system value="urn:ietf:rfc:3986"/>
     <value value="urn:oid:2.16.840.1.113883.4.642.1.1108"/>
   </identifier>
-  <version value="2.0.1"/>
+  <version value="3.0.0"/>
   <name value="LocationType"/>
   <title value="Location type"/>
   <status value="active"/>
@@ -39,71 +39,77 @@
   <copyright value="This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: https://terminology.hl7.org/license"/>
   <caseSensitive value="true"/>
   <valueSet value="http://terminology.hl7.org/ValueSet/location-physical-type"/>
+  <hierarchyMeaning value="is-a"/>
   <content value="complete"/>
   <concept>
-    <code value="si"/>
-    <display value="Site"/>
-    <definition value="A collection of buildings or other locations such as a site or a campus."/>
-  </concept>
-  <concept>
-    <code value="bu"/>
-    <display value="Building"/>
-    <definition value="Any Building or structure. This may contain rooms, corridors, wings, etc. It might not have walls, or a roof, but is considered a defined/allocated space."/>
-  </concept>
-  <concept>
-    <code value="wi"/>
-    <display value="Wing"/>
-    <definition value="A Wing within a Building, this often contains levels, rooms and corridors."/>
-  </concept>
-  <concept>
-    <code value="wa"/>
-    <display value="Ward"/>
-    <definition value="A Ward is a section of a medical facility that may contain rooms and other types of location."/>
-  </concept>
-  <concept>
-    <code value="lvl"/>
-    <display value="Level"/>
-    <definition value="A Level in a multi-level Building/Structure."/>
-  </concept>
-  <concept>
-    <code value="co"/>
-    <display value="Corridor"/>
-    <definition value="Any corridor within a Building, that may connect rooms."/>
-  </concept>
-  <concept>
-    <code value="ro"/>
-    <display value="Room"/>
-    <definition value="A space that is allocated as a room, it may have walls/roof etc., but does not require these."/>
-  </concept>
-  <concept>
-    <code value="bd"/>
-    <display value="Bed"/>
-    <definition value="A space that is allocated for sleeping/laying on. This is not the physical bed/trolley that may be moved about, but the space it may occupy."/>
-  </concept>
-  <concept>
-    <code value="ve"/>
-    <display value="Vehicle"/>
-    <definition value="A means of transportation."/>
-  </concept>
-  <concept>
-    <code value="ho"/>
-    <display value="House"/>
-    <definition value="A residential dwelling. Usually used to reference a location that a person/patient may reside."/>
-  </concept>
-  <concept>
-    <code value="ca"/>
-    <display value="Cabinet"/>
-    <definition value="A container that can store goods, equipment, medications or other items."/>
-  </concept>
-  <concept>
-    <code value="rd"/>
-    <display value="Road"/>
-    <definition value="A defined path to travel between 2 points that has a known name."/>
-  </concept>
-  <concept>
-    <code value="area"/>
-    <display value="Area"/>
-    <definition value="A defined physical boundary of something, such as a flood risk zone, region, postcode"/>
+    <code value="ph"/>
+    <display value="Physical"/>
+    <definition value="A location representing a place, space, structure or container in the physical world. It may be fixed or mobile, and is distinct from a virtual location or conceptual jurisdiction."/>
+    <concept>
+      <code value="si"/>
+      <display value="Site"/>
+      <definition value="A collection of buildings or other locations such as a site or a campus."/>
+    </concept>
+    <concept>
+      <code value="bu"/>
+      <display value="Building"/>
+      <definition value="Any Building or structure. This may contain rooms, corridors, wings, etc. It might not have walls, or a roof, but is considered a defined/allocated space."/>
+    </concept>
+    <concept>
+      <code value="wi"/>
+      <display value="Wing"/>
+      <definition value="A Wing within a Building, this often contains levels, rooms and corridors."/>
+    </concept>
+    <concept>
+      <code value="wa"/>
+      <display value="Ward"/>
+      <definition value="A Ward is a section of a medical facility that may contain rooms and other types of location."/>
+    </concept>
+    <concept>
+      <code value="lvl"/>
+      <display value="Level"/>
+      <definition value="A Level in a multi-level Building/Structure."/>
+    </concept>
+    <concept>
+      <code value="co"/>
+      <display value="Corridor"/>
+      <definition value="Any corridor within a Building, that may connect rooms."/>
+    </concept>
+    <concept>
+      <code value="ro"/>
+      <display value="Room"/>
+      <definition value="A space that is allocated as a room, it may have walls/roof etc., but does not require these."/>
+    </concept>
+    <concept>
+      <code value="bd"/>
+      <display value="Bed"/>
+      <definition value="A space that is allocated for sleeping/laying on. This is not the physical bed/trolley that may be moved about, but the space it may occupy."/>
+    </concept>
+    <concept>
+      <code value="ve"/>
+      <display value="Vehicle"/>
+      <definition value="A means of transportation."/>
+    </concept>
+    <concept>
+      <code value="ho"/>
+      <display value="House"/>
+      <definition value="A residential dwelling. Usually used to reference a location that a person/patient may reside."/>
+    </concept>
+    <concept>
+      <code value="ca"/>
+      <display value="Cabinet"/>
+      <definition value="A container that can store goods, equipment, medications or other items."/>
+    </concept>
+    <concept>
+      <code value="rd"/>
+      <display value="Road"/>
+      <definition value="A defined path to travel between 2 points that has a known name."/>
+    </concept>
+    <concept>
+      <code value="area"/>
+      <display value="Area"/>
+      <definition value="A defined physical boundary of something, such as a flood risk zone, region, postcode"/>
+    </concept>
   </concept>
   <concept>
     <code value="jdn"/>
