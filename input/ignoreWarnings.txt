@@ -148,3 +148,21 @@ None of the codings provided are in the value set 'Naming System Identifier Syst
 
 # 36 This is THO
 Most code systems defined in HL7 IGs will need to move to THO later during the process.%
+
+#37 will think about replacing the markdown extension
+CodeSystem/concept-properties: CodeSystem.extension[3]: The extension http://hl7.org/fhir/StructureDefinition/codesystem-use-markdown|5.4.1 is deprecated with the note: 'This extension is deprecated as the Terminology Infrastructure work group felt there wasn't a use case for the extension'
+
+# Will mention to owners of the value set after this release
+WARNING: ValueSet.where(id = 'color-codes'): Error from https://tx.healthall.co.kr/fhir/r5: Error: The code system definition for http://terminology.hl7.org/CodeSystem/color-rgb has no content, so this expansion cannot be performed
+WARNING: ValueSet.where(id = 'snomed-intl-gps'): Error from https://tx.fhir.org/r5: Error: http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20200731 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
+WARNING: ValueSet.where(id = 'statistic-type'): Error from https://tx.fhir.org/r5: Error: https://fevir.net/sevco|2.0 is not held on this server, and is provided by http://tx.hl7europe.eu/r5, but 'handlesSelecting' isn't supported for code systems on other servers
+WARNING: ValueSet.where(id = 'study-design'): Error from https://tx.fhir.org/r5: Error: https://fevir.net/sevco|2.0 is not held on this server, and is provided by http://tx.hl7europe.eu/r5, but 'handlesSelecting' isn't supported for code systems on other servers
+WARNING: ValueSet.where(id = 'time-period-ranges'): Error from https://tx.healthall.co.kr/fhir/r5: Error: The code system definition for http://terminology.hl7.org/CodeSystem/time-period-ranges has no content, so this expansion cannot be performed
+WARNING: ValueSet.where(id = 'image-reference-type'): Unable to expand included value set 'http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_7151.html': Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'doi:10.1016/S0735-1097(99)00126-6' could not be found, so the value set cannot be expanded
+ (and Error from https://tx.fhir.org/r5: Error: A definition for CodeSystem 'doi:10.1016/S0735-1097(99)00126-6' could not be found, so the value set cannot be expanded
+)
+WARNING: ValueSet.where(id = 'ColorRGB'): Error from https://tx.healthall.co.kr/fhir/r5: Error: The code system definition for http://terminology.hl7.org/CodeSystem/color-rgb has no content, so this expansion cannot be performed
+
+# versionNeeded code systems where the value sets don't specify a version will be fixed in a later version
+%The code system 'https://fevir.net/sevco' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version
+%The code system 'http://nucc.org/provider-taxonomy' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version
