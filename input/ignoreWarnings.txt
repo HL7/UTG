@@ -92,6 +92,7 @@ The markdown contains content that appears to be an embedded HTML tag starting a
 # 25 need to resolve property issues later
 Type_Specific_Checks_DT_URL_Resolve
 CODESYSTEM_PROPERTY_BAD_INTERNAL_REFERENCE
+WARNING: ValueSet/jurisdiction: ValueSet.compose.include[2].filter[0]: The property 'class' is not known for the system 'http://unstats.un.org/unsd/methods/m49/m49.htm', so may not be understood by the terminology ecosystem. Known properties for this system: concept,code,status,inactive,effectiveDate,deprecationDate,retirementDate,notSelectable,synonym,comment,itemWeight
 
 # 27 Will resolve bad filters later
 VALUESET_BAD_FILTER_VALUE_VALID_CODE
@@ -149,10 +150,10 @@ None of the codings provided are in the value set 'Naming System Identifier Syst
 # 36 This is THO
 Most code systems defined in HL7 IGs will need to move to THO later during the process.%
 
-#37 will think about replacing the markdown extension
+# 37 will think about replacing the markdown extension
 CodeSystem/concept-properties: CodeSystem.extension[3]: The extension http://hl7.org/fhir/StructureDefinition/codesystem-use-markdown|5.4.1 is deprecated with the note: 'This extension is deprecated as the Terminology Infrastructure work group felt there wasn't a use case for the extension'
 
-# Will mention to owners of the value set after this release
+# 38 Will mention to owners of the value set after this release
 WARNING: ValueSet.where(id = 'color-codes'): Error from https://tx.healthall.co.kr/fhir/r5: Error: The code system definition for http://terminology.hl7.org/CodeSystem/color-rgb has no content, so this expansion cannot be performed
 WARNING: ValueSet.where(id = 'snomed-intl-gps'): Error from https://tx.fhir.org/r5: Error: http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20200731 is not held on this server, and is provided by https://tx.ontoserver.csiro.au/fhir, but 'handlesSelecting' isn't supported for code systems on other servers
 WARNING: ValueSet.where(id = 'statistic-type'): Error from https://tx.fhir.org/r5: Error: https://fevir.net/sevco|2.0 is not held on this server, and is provided by http://tx.hl7europe.eu/r5, but 'handlesSelecting' isn't supported for code systems on other servers
@@ -163,6 +164,9 @@ WARNING: ValueSet.where(id = 'image-reference-type'): Unable to expand included 
 )
 WARNING: ValueSet.where(id = 'ColorRGB'): Error from https://tx.healthall.co.kr/fhir/r5: Error: The code system definition for http://terminology.hl7.org/CodeSystem/color-rgb has no content, so this expansion cannot be performed
 
-# versionNeeded code systems where the value sets don't specify a version will be fixed in a later version
+# 39 versionNeeded code systems where the value sets don't specify a version will be fixed in a later version
 %The code system 'https://fevir.net/sevco' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version
 %The code system 'http://nucc.org/provider-taxonomy' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version
+
+# 40 should resolve once the concept properties the publisher checks actually comes from THO.
+WARNING: CodeSystem/concept-properties: CodeSystem.property[0]: The uri 'http://hl7.org/fhir/concept-properties#dataType' for the property 'dataType' implies a property with that URI exists in the CodeSystem FHIR Defined Concept Properties for http://hl7.org/fhir/concept-properties, or the code 'dataType' does, but neither were found
